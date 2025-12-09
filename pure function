@@ -1,0 +1,9 @@
+from math import pi
+
+def calculate_circle_area(area):
+
+  return area
+
+radius = int(input("Enter the radius values: "))
+area = (4)* (pi) * (radius **2)
+print(calculate_circle_area(area))
